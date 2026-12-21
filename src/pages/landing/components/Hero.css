@@ -1,0 +1,88 @@
+/* Fondo del Hero */
+.hero-background {
+  background:
+    radial-gradient(
+      ellipse at top left,
+      rgba(229, 137, 46, 0.35),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at bottom right,
+      rgba(212, 217, 139, 0.30),
+      transparent 40%
+    ),
+    #E7DCCB;
+}
+
+/* Etiqueta superior */
+.hero-label {
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1.76px;
+  text-transform: uppercase;
+  color: #B85F21;
+}
+
+/* Título principal */
+.hero-title {
+  font-family: var(--font-heading);
+  font-size: clamp(28px, 14cqi, 118px);
+  font-weight: 400;
+  line-height: 0.97;
+  letter-spacing: -0.10em;
+  text-transform: uppercase;
+  color: var(--color-black);
+}
+
+/* Texto destacado del título */
+.hero-title-accent {
+  font-family: var(--font-accent);
+  font-style: italic;
+  letter-spacing: -0.05em;
+  color: var(--color-primary);
+}
+
+/* Descripción */
+.hero-description {
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.42;
+  color: #3F392F;
+  max-width: 752px;
+}
+
+/* Fotografía */
+.hero-image {
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Tarjeta de clientes */
+.hero-client-card {
+  max-width: 330px;
+  background-color: var(--color-cream);
+}
+
+/* Fila de cliente */
+.hero-client-row {
+  border-bottom: 1px solid #D8CFC0;
+}
+
+.hero-client-row:last-child {
+  border-bottom: none;
+}
+
+/* Nombre del cliente */
+.hero-client-name {
+  font-size: 12px;
+  font-weight: 900;
+  color: var(--color-black);
+}
+
+/* Estado del cliente */
+.hero-client-status {
+  font-size: 11px;
+  color: #756B5D;
+  text-align: right;
+}
