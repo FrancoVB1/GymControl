@@ -17,11 +17,11 @@ const Hero = () => {
         {/* Columna izquierda */}
         <div className="flex flex-col items-start py-10 lg:pr-8 min-w-0 [container-type:inline-size]">
 
-                <span className="hero-label">
+                <span className="section-label section-label-dark">
                     Software de gestión para gimnasios
                 </span>
 
-                <h1 className="hero-title mt-12 lg:mt-24">
+                <h1 className="section-title uppercase text-[clamp(28px,14cqi,118px)] leading-[0.97] tracking-[-0.10em] text-(--color-black) mt-12 lg:mt-24">
                     <span className="block">
                     Dedícate a
                     </span>
@@ -30,7 +30,7 @@ const Hero = () => {
                     Hacer crecer
                     </span>
 
-                    <span className="hero-title-accent block">
+                    <span className="block font-accent italic tracking-[-0.05em] text-(--color-primary)">
                     Tu gimnasio
                     </span>
                 </h1>
@@ -57,14 +57,14 @@ const Hero = () => {
         </div>
 
         {/* Columna derecha */}
-        <div className="relative min-w-0 py-8 pb-16">
+        <div className="min-w-0 py-8 pb-16">
 
                 <div className="relative">
 
                     <img
                     src={heroGym}
                     alt="Interior del gimnasio"
-                    className="hero-image h-[460px] lg:h-[640px]"
+                    className="w-full h-[460px] lg:h-[640px] object-cover"
                     />
 
                     {/* Tarjeta de clientes */}

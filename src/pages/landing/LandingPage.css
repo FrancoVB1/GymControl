@@ -7,9 +7,9 @@
   --color-border: #BFB7A8;
 }
 
-.btn-primary,
-.btn-dark,
-.btn-outline {
+.landing-page .btn-primary,
+.landing-page .btn-dark,
+.landing-page .btn-outline {
   font-family: var(--font-body);
   font-size: 14px;
   font-weight: 900;
@@ -62,4 +62,31 @@
 
 .font-accent {
   font-family: var(--font-accent);
+}
+
+
+/* Etiquetas de sección */
+@layer components {
+
+  .landing-page .section-label {
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1.76px;
+    text-transform: uppercase;
+    color: var(--color-primary);
+  }
+
+  .landing-page .section-label-dark {
+    color: #B85F21;
+  }
+
+  .landing-page .section-title {
+    font-family: var(--font-heading);
+    font-size: clamp(36px, 4.5vw, 64px);
+    font-weight: 400;
+    line-height: 0.95;
+    letter-spacing: -0.07em;
+  }
+
 }
