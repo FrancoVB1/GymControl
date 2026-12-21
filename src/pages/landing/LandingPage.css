@@ -1,0 +1,61 @@
+/* Variables de la Landing Page */
+.landing-page {
+  --color-primary: #E5892E;
+  --color-primary-dark: #AE6521;
+  --color-black: #0C0C0A;
+  --color-cream: #FAF3E7;
+  --color-border: #BFB7A8;
+}
+
+.btn-primary,
+.btn-dark,
+.btn-outline {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 900;
+  text-transform: uppercase;
+  padding: 18px 26px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color 0.2s ease,
+              color 0.2s ease;
+}
+
+/* Botón principal - Naranja */
+.landing-page .btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-black);
+  border-bottom: 4px solid var(--color-primary-dark);
+}
+
+.landing-page .btn-primary:hover {
+  background-color: #E47813;
+}
+
+/* Botón oscuro */
+.landing-page .btn-dark {
+  background-color: var(--color-black);
+  color: var(--color-cream);
+}
+
+.landing-page .btn-dark:hover {
+  background-color: #292925;
+}
+
+/* Botón con borde */
+.landing-page .btn-outline {
+  background-color: var(--color-cream);
+  color: var(--color-black);
+  border: 1px solid var(--color-border);
+}
+
+.landing-page .btn-outline:hover {
+  background-color: #E8DFD0;
+}
+
+.landing-page .btn-primary:focus-visible,
+.landing-page .btn-dark:focus-visible,
+.landing-page .btn-outline:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
+}
