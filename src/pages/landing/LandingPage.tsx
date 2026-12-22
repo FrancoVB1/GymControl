@@ -1,6 +1,7 @@
 import Hero from './components/Hero'
 import Navbar from './components/Navbar'
 import Problems from './components/Problems'
+import Solution from './components/Solution'
 import './LandingPage.css'
 
 const LandingPage = () => {
@@ -10,6 +11,7 @@ const LandingPage = () => {
       <Navbar/>
       <Hero/>
       <Problems/>
+      <Solution/>
     </div>
   </>
   )
