@@ -98,12 +98,12 @@ return (
       </div>
       
 
-      <div className="grid grid-cols-[1fr_auto_1fr] items-center mt-4">
+      <div className="grid grid-cols-1 sm:grid-cols-[1fr_auto_1fr] items-center gap-4 mt-4">
           {/*Boton Pausar-Reproducir*/}
            <button
             type="button"
             onClick={() => setIsPlaying((prev) => !prev)}
-            className="carousel-playback flex items-center justify-center gap-3 justify-self-start"
+            className="carousel-playback flex items-center justify-center gap-3 justify-self-center sm:justify-self-start order-2 sm:order-1"
           >
               {isPlaying ? (<Pause size={22} fill="currentColor" strokeWidth={0} aria-hidden="true" />) :
                             (<Play size={22} fill="currentColor" strokeWidth={0} aria-hidden="true"/>)}
@@ -116,7 +116,8 @@ return (
 
 
           {/* Indicadores */}
-          <div className="flex justify-center gap-2 mt-8">
+          <div className="flex items-center justify-center gap-2
+                order-1 sm:order-2">
 
             {slides.map((slide, index) => (
               <button

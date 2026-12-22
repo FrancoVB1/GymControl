@@ -1,0 +1,40 @@
+/* Contenedor del formulario */
+.contact-form {
+  background-color: #151513;
+  color: var(--color-cream);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+/* Etiquetas de los campos */
+.contact-form-label {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #C8C3B8;
+}
+
+/* Campos de entrada */
+.contact-form-input {
+  width: 100%;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 400;
+  padding: 15px 16px;
+  background-color: #29261E;
+  color: var(--color-cream);
+  border: 1px solid #454037;
+  transition: border-color 0.2s ease;
+}
+
+/* Texto provisional */
+.contact-form-input::placeholder {
+  color: #938D81;
+}
+
+/* Estado seleccionado */
+.contact-form-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}

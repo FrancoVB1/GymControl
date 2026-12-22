@@ -1,6 +1,22 @@
 import './Solution.css'
 import DashboardCarousel from './DashboardCarousel'
 
+import gymManagement from '../../../assets/images/landing/gym-solution-1.jpg'
+import gymEquipment from '../../../assets/images/landing/gym-solution-2.jpg'
+
+const photos = [
+  {
+    image: gymManagement,
+    alt: 'Administradora gestionando un gimnasio',
+    description: 'Gestiona clientes, pagos y accesos desde una sola plataforma.',
+  },
+  {
+    image: gymEquipment,
+    alt: 'Equipamiento de un gimnasio',
+    description: 'Conoce la actividad de tu gimnasio y toma mejores decisiones.',
+  },
+]
+
 const Solution = () => {
   return (
     <section id="software" className="solution-section">
@@ -26,7 +42,23 @@ const Solution = () => {
         </div>
 
         {/* Fotografías complementarias */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-16">
+              {photos.map((photo) => (
+                <figure key={photo.alt} className="relative overflow-hidden">
+
+                <img
+                  src={photo.image}
+                  alt={photo.alt}
+                  className="w-full h-[260px] lg:h-[300px] object-cover"
+                  loading="lazy"
+                />
+
+                <figcaption className="solution-photo-caption absolute bottom-4 left-4 right-4 p-4">
+                  {photo.description}
+                </figcaption>
+
+                </figure>
+              ))}
 
         </div>
 

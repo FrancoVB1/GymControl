@@ -2,3 +2,13 @@
   background-color: #DED1BD;
   color: var(--color-black);
 }
+
+.solution-photo-caption {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--color-cream);
+  background-color: rgba(12, 12, 10, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}

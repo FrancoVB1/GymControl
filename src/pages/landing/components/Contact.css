@@ -1,0 +1,38 @@
+.contact-section {
+  background-color: #DED1BD;
+  color: var(--color-black);
+}
+
+/* Separador de cada paso */
+.contact-step {
+  border-top: 1px solid var(--color-border);
+}
+
+/* Círculo numerado */
+.contact-step-number {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--color-black);
+  color: var(--color-primary);
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Título del paso */
+.contact-step-title {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.05em;
+}
+
+/* Descripción del paso */
+.contact-step-description {
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.5;
+  color: #3F392F;
+}
