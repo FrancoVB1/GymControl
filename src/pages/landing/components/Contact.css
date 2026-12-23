@@ -1,5 +1,5 @@
 .contact-section {
-  background-color: #DED1BD;
+  background-color: var(--color-cream);
   color: var(--color-black);
 }
 

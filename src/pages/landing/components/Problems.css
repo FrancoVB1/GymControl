@@ -1,28 +1,27 @@
-/* Fondo de la sección */
 .problems-section {
   background-color: #151513;
   color: var(--color-cream);
 }
 
-/* Cuadrícula */
+
 .problems-grid {
   background-color: #414039;
   border: 1px solid #414039;
 }
 
-/* Tarjeta */
+
 .problem-card {
   background-color: #151513;
   transition: background-color 0.3s ease;
 }
 
-/* Tarjetas con fondo diferenciado */
+
 .problem-card:nth-child(2),
 .problem-card:nth-child(5) {
   background-color: #211E1A;
 }
 
-/* Título de la tarjeta */
+
 .problem-card-title {
   font-family: var(--font-heading);
   font-size: 22px;
@@ -31,7 +30,7 @@
   letter-spacing: -0.05em;
 }
 
-/* Descripción de la tarjeta */
+
 .problem-card-description {
   font-family: var(--font-body);
   font-size: 14px;

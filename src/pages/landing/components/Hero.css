@@ -1,4 +1,3 @@
-/* Fondo del Hero */
 .hero-background {
   background:
     radial-gradient(
@@ -14,7 +13,6 @@
     #E7DCCB;
 }
 
-/* Descripción */
 .hero-description {
   font-family: var(--font-body);
   font-weight: 400;
@@ -23,13 +21,11 @@
   max-width: 752px;
 }
 
-/* Tarjeta de clientes */
 .hero-client-card {
   max-width: 330px;
   background-color: var(--color-cream);
 }
 
-/* Fila de cliente */
 .hero-client-row {
   border-bottom: 1px solid #D8CFC0;
 }
@@ -38,14 +34,14 @@
   border-bottom: none;
 }
 
-/* Nombre del cliente */
+
 .hero-client-name {
   font-size: 12px;
   font-weight: 900;
   color: var(--color-black);
 }
 
-/* Estado del cliente */
+
 .hero-client-status {
   font-size: 11px;
   color: #756B5D;

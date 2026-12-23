@@ -1,5 +1,6 @@
 import './Solution.css'
 import DashboardCarousel from './DashboardCarousel'
+import Roles01 from './Roles01'
 
 import gymManagement from '../../../assets/images/landing/gym-solution-1.jpg'
 import gymEquipment from '../../../assets/images/landing/gym-solution-2.jpg'
@@ -23,9 +24,13 @@ const Solution = () => {
 
       <div className="max-w-[1280px] mx-auto px-6 py-16 lg:py-24">
 
-        {/* Encabezado */}
+        
         <div>
-          <h2 className="section-title max-w-[760px]">
+          <span className="section-label section-label-dark">
+            La solución
+          </span>
+
+          <h2 className="section-title mt-5 max-w-[760px]">
             Toda la gestión de tu gimnasio en un solo lugar
           </h2>
 
@@ -36,9 +41,14 @@ const Solution = () => {
           </p>
         </div>
 
-        {/* Carrusel del dashboard */}
-        <div className="mt-16">
+        
+        <div className="mt-12">
             <DashboardCarousel/>
+        </div>
+
+        {/* Roles de la plataforma */}
+        <div className="mt-20">
+          <Roles01 />
         </div>
 
         {/* Fotografías complementarias */}

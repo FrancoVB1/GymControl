@@ -1,17 +1,10 @@
 import { useState } from 'react'
 import { Menu, X } from 'lucide-react'
+import { navLinks } from '../data/navigation'
 import gymControlLogo from '../../../assets/images/gym-control.svg'
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false)
-
-  const links = [
-    { name: 'Control', href: '#control' },
-    { name: 'Software', href: '#software' },
-    { name: 'Alta de clientes', href: '#como-funciona' },
-    { name: 'Roles', href: '#roles' },
-    { name: 'Contacto', href: '#contacto' },
-  ]
 
   return (
     <header className="bg-[#EDE7D9] border-b border-[#BFB7A8]">
@@ -35,13 +28,13 @@ const Navbar = () => {
 
           {/* Navegación Desktop */}
           <ul className="hidden xl:flex items-center gap-8 text-[14px] font-bold text-[#3F392F]">
-            {links.map((link) => (
+            {navLinks.map((link) => (
               <li key={link.href}>
                 <a
                   href={link.href}
                   className="hover:text-[#E5892E] transition-colors"
                 >
-                  {link.name}
+                  {link.label}
                 </a>
               </li>
             ))}
@@ -64,7 +57,7 @@ const Navbar = () => {
             </a>
           </div>
 
-          {/* Botón hamburguesa */}
+          
           <button
               type="button"
               onClick={() => setIsOpen(!isOpen)}
@@ -111,7 +104,7 @@ const Navbar = () => {
 
               {/* Enlaces Mobile */}
               <ul className="flex flex-col text-[15px] font-bold text-[#3F392F]">
-                {links.map((link) => (
+                {navLinks.map((link) => (
                   <li
                     key={link.href}
                     className="border-b border-[#BFB7A8]"
@@ -121,7 +114,7 @@ const Navbar = () => {
                       onClick={() => setIsOpen(false)}
                       className="block py-4 hover:text-[#E5892E] transition-colors"
                     >
-                      {link.name}
+                      {link.label}
                     </a>
                   </li>
                 ))}

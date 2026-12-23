@@ -26,13 +26,14 @@
   background-color: var(--color-primary);
   color: var(--color-black);
   border-bottom: 4px solid var(--color-primary-dark);
+  padding-bottom: 15px;
 }
 
 .landing-page .btn-primary:hover {
   background-color: #E47813;
 }
 
-/* Botón oscuro */
+
 .landing-page .btn-dark {
   background-color: var(--color-black);
   color: var(--color-cream);
@@ -42,7 +43,7 @@
   background-color: #292925;
 }
 
-/* Botón con borde */
+
 .landing-page .btn-outline {
   background-color: var(--color-cream);
   color: var(--color-black);
@@ -65,7 +66,7 @@
 }
 
 
-/* Etiquetas de sección */
+
 @layer components {
 
   .landing-page .section-label {
@@ -89,4 +90,37 @@
     letter-spacing: -0.07em;
   }
 
+}
+
+/* Barra de desplazamiento de la landing */
+html:has(.landing-page)::-webkit-scrollbar {
+  width: 13px;
+}
+
+html:has(.landing-page)::-webkit-scrollbar-track {
+  background-color: #FAF3E7;
+}
+
+html:has(.landing-page)::-webkit-scrollbar-thumb {
+  background-color: #E5892E;
+  border: 3px solid #FAF3E7;
+  border-radius: 10px;
+}
+
+
+html:has(.landing-page)::-webkit-scrollbar-thumb:hover {
+  background-color: #AE6521;
+}
+
+/* Compatibilidad con Firefox */
+@supports not selector(::-webkit-scrollbar) {
+  html:has(.landing-page) {
+    scrollbar-width: thin;
+    scrollbar-color: #E5892E #FAF3E7;
+  }
+}
+
+.landing-page img {
+  -webkit-user-drag: none;
+  user-select: none;
 }

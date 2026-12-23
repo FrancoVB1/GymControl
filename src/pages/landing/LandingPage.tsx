@@ -1,4 +1,5 @@
 import Contact from './components/Contact'
+import Footer from './components/Footer'
 import Hero from './components/Hero'
 import Navbar from './components/Navbar'
 import Problems from './components/Problems'
@@ -10,10 +11,15 @@ const LandingPage = () => {
   <>
     <div className="landing-page">
       <Navbar/>
-      <Hero/>
-      <Problems/>
-      <Solution/>
-      <Contact/>
+
+      <main>
+        <Hero/>
+        <Problems/>
+        <Solution/>
+        <Contact/>
+      </main>
+      <Footer/>
+
     </div>
   </>
   )

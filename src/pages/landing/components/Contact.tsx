@@ -40,7 +40,7 @@ const Contact = () => {
                     organizada de tu negocio.
                 </p>
 
-                {/* Pasos de activación */}
+                
                 <ol className="mt-12">
 
                         {steps.map((step, index) => (
