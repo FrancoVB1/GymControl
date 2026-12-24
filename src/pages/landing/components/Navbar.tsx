@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Menu, X } from 'lucide-react'
 import { navLinks } from '../data/navigation'
+import { Link } from 'react-router'
 import gymControlLogo from '../../../assets/images/gym-control.svg'
 
 const Navbar = () => {
@@ -42,12 +43,12 @@ const Navbar = () => {
 
           {/* Botones Desktop */}
           <div className="hidden xl:flex items-center gap-3 shrink-0">
-            <a
-              href="/login"
+            <Link
+              to="/login"
               className="btn-outline inline-flex items-center"
             >
               Iniciar sesión
-            </a>
+            </Link>
 
             <a
               href="#contacto"
@@ -122,13 +123,13 @@ const Navbar = () => {
 
               {/* Botones Mobile */}
               <div className="flex flex-col gap-3 mt-6">
-                <a
-                  href="/login"
+                <Link
+                  to="/login"
                   className="btn-outline text-center"
                   onClick={() => setIsOpen(false)}
                 >
                   Iniciar sesión
-                </a>
+                </Link>
 
                 <a
                   href="#contacto"
