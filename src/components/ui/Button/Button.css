@@ -1,0 +1,35 @@
+/* Estilos compartidos */
+.ui-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+/* Variante: autenticación */
+.ui-button--auth {
+  background-color: #E5892E;
+  color: #0C0C0A;
+  border: 1px solid transparent;
+  border-bottom: 4px solid #AE6521;
+  padding: 18px 26px 15px;
+  font-size: 14px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.ui-button--auth:not(:disabled):hover {
+  background-color: #E47813;
+}
+
+.ui-button--auth:focus-visible {
+  outline: 2px solid #AE6521;
+  outline-offset: 4px;
+}
+
+.ui-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

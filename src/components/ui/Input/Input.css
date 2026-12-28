@@ -1,0 +1,54 @@
+/* Estructura compartida */
+.ui-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ui-input {
+  width: 100%;
+  transition: border-color 0.2s ease;
+}
+
+.ui-input-adornment {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+}
+
+/* Variante: autenticación */
+.ui-field--auth .ui-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #3F392F;
+}
+
+.ui-field--auth .ui-input {
+  min-height: 54px;
+  padding: 14px 16px;
+  background-color: #FFFFFF;
+  border: 1px solid #BFB7A8;
+  font-size: 15px;
+  color: #0C0C0A;
+}
+
+.ui-field--auth .ui-input::placeholder {
+  color: #8E8C8C;
+}
+
+.ui-field--auth .ui-input:focus {
+  outline: 2px solid #E5892E;
+  outline-offset: 1px;
+}
+
+.ui-field--auth .ui-input--with-adornment {
+  padding-right: 48px;
+}
+
+.ui-input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
