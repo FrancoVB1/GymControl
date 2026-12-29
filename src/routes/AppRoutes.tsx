@@ -5,6 +5,8 @@ import AuthLayout from '../layouts/AuthLayout'
 import RegisterPage from '../pages/auth/register/RegisterPage'
 import ForgotPasswordPage from '../pages/auth/forgot-password/ForgotPasswordPage'
 import ResetPasswordPage from '../pages/auth/reset-password/ResetPasswordPage'
+import ManagementLayout from '../layouts/ManagementLayout'
+import ManagementHomePage from '../pages/management/home/ManagementHomePage'
 
 const AppRoutes = () => {
   return (
@@ -17,6 +19,14 @@ const AppRoutes = () => {
         <Route path="/register" element={<RegisterPage />} />
         <Route path="/forgot-password" element={<ForgotPasswordPage />} />
         <Route path="/reset-password" element={<ResetPasswordPage />} />
+      </Route>
+
+      <Route path="/management" element={<ManagementLayout />}>
+        <Route index element={<ManagementHomePage />} />
+          <Route path="clients" element={<h1>Clientes</h1>} />
+          <Route path="dashboard" element={<h1>Dashboards</h1>} />
+          <Route path="attendance" element={<h1>Código QR</h1>} />
+          <Route path="settings" element={<h1>Configuración</h1>} />
       </Route>
 
 
