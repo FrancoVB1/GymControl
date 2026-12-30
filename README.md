@@ -1,32 +1,141 @@
-# React + TypeScript + Vite
+# GymControl
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+GymControl es una aplicación web SaaS orientada a la gestión
+y control de gimnasios, diseñada para centralizar la administración
+de clientes, membresías, sedes y registros de asistencia.
 
-Currently, two official plugins are available:
+El sistema busca facilitar la gestión diaria de los gimnasios
+mediante una interfaz moderna, intuitiva, responsive y personalizable.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tecnologías utilizadas
 
-## React Compiler
+- React
+- TypeScript
+- Vite
+- Tailwind CSS v4
+- React Router
+- Lucide React
+- Fontsource
+- Oxlint
+- Git y GitHub
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Funcionalidades del sistema
 
-## Expanding the Oxlint configuration
+- Gestión de clientes.
+- Control de asistencia mediante códigos QR.
+- Administración de membresías.
+- Gestión de múltiples sedes.
+- Visualización de métricas e indicadores.
+- Personalización visual por gimnasio.
+- Gestión de usuarios según sus roles.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+## Roles del sistema
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+| Rol | Descripción |
+| --- | --- |
+| Cliente | Consulta sus membresías, asistencias y métricas personales. |
+| Administrador | Gestiona clientes, membresías y asistencias del gimnasio. |
+| Propietario | Administra el gimnasio y tiene acceso a funciones adicionales de gestión. |
+| Superadministrador | Gestiona los gimnasios registrados en GymControl. |
+
+## Estado del desarrollo
+
+- [x] Landing Page.
+- [x] Diseño responsive.
+- [x] Interfaces de inicio de sesión y recuperación de contraseña.
+- [x] Configuración de rutas y layouts.
+- [x] Layout administrativo.
+- [x] Sidebar y Header reutilizables.
+- [x] Sidebar móvil con animaciones y mejoras de accesibilidad.
+- [x] Componentes de interfaz reutilizables.
+- [x] Personalización de colores mediante variables CSS.
+- [x] Tarjetas de métricas administrativas.
+- [x] Visualización del aforo.
+- [x] Listado de membresías próximas a vencer.
+- [x] Gráfico de miembros por sede.
+
+## Arquitectura del frontend
+
+El proyecto utiliza una arquitectura basada en componentes,
+layouts y módulos organizados por funcionalidades.
+
+```text
+src/
+├── assets/
+├── components/
+│   ├── layout/
+│   └── ui/
+├── layouts/
+├── pages/
+│   ├── landing/
+│   ├── auth/
+│   └── management/
+├── routes/
+├── App.tsx
+├── index.css
+└── main.tsx
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### Principios de desarrollo
+
+- Reutilización de componentes.
+- Separación de responsabilidades.
+- Composición de componentes.
+- Tipado estático con TypeScript.
+- Diseño responsive y mobile-first.
+- Accesibilidad web.
+- Separación entre datos y presentación.
+- Personalización mediante variables CSS.
+- Código legible y mantenible.
+
+## Instalación y ejecución
+
+### Requisitos
+
+- Node.js
+- npm
+- Git
+
+### Instalar dependencias
+
+```bash
+npm install
+```
+
+### Ejecutar el entorno de desarrollo
+
+```bash
+npm run dev
+```
+
+### Generar la compilación de producción
+
+```bash
+npm run build
+```
+
+### Visualizar la compilación de producción
+
+```bash
+npm run preview
+```
+
+## Diseño de interfaz
+
+Las interfaces de GymControl están diseñadas en Figma
+y se implementan utilizando Tailwind CSS y componentes reutilizables.
+
+El sistema cuenta con una identidad visual propia y está
+preparado para incorporar la personalización de colores
+según cada gimnasio.
+
+## Estado del proyecto
+
+Actualmente, GymControl se encuentra en desarrollo.
+
+El frontend utiliza datos simulados para construir y validar
+las interfaces antes de realizar la integración con el backend.
+
+---
+
+GymControl | Software de gestión para gimnasios.
