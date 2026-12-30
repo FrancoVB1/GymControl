@@ -24,3 +24,10 @@ html {
     scroll-behavior: auto;
   }
 }
+
+.app-layout {
+  --font-heading: 'Inter Variable', sans-serif;
+  --font-body: 'Inter Variable', sans-serif;
+
+  font-family: var(--font-body);
+}

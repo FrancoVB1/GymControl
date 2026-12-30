@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useCallback } from 'react'
 import { Outlet } from 'react-router'
 
 import Sidebar from '../components/layout/Sidebar/Sidebar'
@@ -14,15 +14,18 @@ const ManagementLayout = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
 
   const openMenu = () => setIsMenuOpen(true)
-  const closeMenu = () => setIsMenuOpen(false)
+  const closeMenu = useCallback(() => {
+    setIsMenuOpen(false)
+  }, [])
 
   return (
-    <div className="min-h-dvh bg-[#F7F4EF] grid
+    <div className="app-layout min-h-dvh bg-[var(--app-background)] grid
                     lg:grid-cols-[252px_minmax(0,1fr)]
                     [--gym-primary:#E5892E]
                     [--gym-primary-soft:#F6D8AE]
                     [--gym-primary-text:#8D4916]
-                    [--gym-primary-foreground:#0C0C0A]">
+                    [--gym-primary-foreground:#0C0C0A]
+                    [--app-background:#F7F4EF]">
 
       {/* Sidebar de escritorio */}
       <div className="hidden lg:block">

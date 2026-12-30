@@ -1,5 +1,6 @@
 import { Menu} from 'lucide-react'
 import gymControlLogo from '../../../assets/images/gym-control.svg'
+import Avatar from '../../ui/Avatar/Avatar'
 
 type HeaderProps = {
   title: string
@@ -20,13 +21,6 @@ const Header = ({
   menuId,
   onMenuClick
 }: HeaderProps) => {
-
-  const initials = userName
-    .trim()
-    .split(/\s+/)
-    .slice(0, 2)
-    .map((word) => word.charAt(0).toUpperCase())
-    .join('')
 
   return (
     <header className="bg-white min-h-[68px] lg:min-h-[102px]
@@ -94,18 +88,10 @@ const Header = ({
           </p>
         </div>
 
-        <div
-          aria-hidden="true"
-          className="flex items-center justify-center
-                     size-8 lg:size-12 xl:size-[68px]
-                     shrink-0 rounded-full
-                     bg-[var(--gym-primary,#E5892E)]
-                     text-[color:var(--gym-primary-foreground,#0C0C0A)]
-                     text-xs lg:text-xl xl:text-[29px]
-                     font-semibold"
-        >
-          {initials}
-        </div>
+        <Avatar name={userName} className="size-8 lg:size-12 xl:size-[68px]
+             text-xs lg:text-xl xl:text-[29px]
+             font-semibold"
+        />
 
       </div>
 
