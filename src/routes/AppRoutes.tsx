@@ -27,6 +27,7 @@ const AppRoutes = () => {
           <Route path="dashboard" element={<h1>Dashboards</h1>} />
           <Route path="attendance" element={<h1>Código QR</h1>} />
           <Route path="settings" element={<h1>Configuración</h1>} />
+          <Route path="clients/new" element={<h1>Agregar cliente</h1>} />
       </Route>
 
 
