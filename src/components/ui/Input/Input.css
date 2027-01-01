@@ -10,6 +10,19 @@
   transition: border-color 0.2s ease;
 }
 
+/* Adornment inicial */
+.ui-input-start-adornment {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  color: #787878;
+  pointer-events: none;
+}
+
+/* Adornment final */
 .ui-input-adornment {
   position: absolute;
   top: 50%;
@@ -44,10 +57,47 @@
   outline-offset: 1px;
 }
 
-.ui-field--auth .ui-input--with-adornment {
+/* Variante: aplicación */
+.ui-field--default .ui-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #4B473F;
+}
+
+.ui-field--default .ui-input {
+  min-height: 44px;
+  padding: 12px 16px;
+  background-color: #FFFFFF;
+  border: 1px solid #E5E0D8;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #0C0C0A;
+}
+
+.ui-field--default .ui-input::placeholder {
+  color: #787878;
+}
+
+.ui-field--default .ui-input:hover {
+  border-color: var(--gym-primary);
+}
+
+.ui-field--default .ui-input:focus {
+  border-color: var(--gym-primary);
+  outline: none;
+  box-shadow: 0 0 0 1px var(--gym-primary);
+}
+
+/* Espacio para los adornments */
+.ui-field .ui-input--with-start-adornment {
+  padding-left: 40px;
+}
+
+.ui-field .ui-input--with-adornment {
   padding-right: 48px;
 }
 
+/* Estado deshabilitado */
 .ui-input:disabled {
   opacity: 0.6;
   cursor: not-allowed;

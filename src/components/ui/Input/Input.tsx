@@ -3,11 +3,12 @@ import type { ComponentPropsWithoutRef, ReactNode } from 'react'
 
 import './Input.css'
 
-type InputVariant = 'auth'
+type InputVariant = 'auth' | 'default'
 
 export type InputProps = ComponentPropsWithoutRef<'input'> & {
-  label: string
+  label?: string
   variant?: InputVariant
+  startAdornment?: ReactNode
   endAdornment?: ReactNode
 }
 
@@ -16,6 +17,7 @@ const Input = ({
   variant = 'auth',
   id,
   className = '',
+  startAdornment,
   endAdornment,
   ...rest
 }: InputProps) => {
@@ -25,16 +27,26 @@ const Input = ({
   return (
     <div className={`ui-field ui-field--${variant}`}>
 
-      <label htmlFor={inputId} className="ui-label">
-        {label}
-      </label>
+      {label && (
+        <label htmlFor={inputId} className="ui-label">
+          {label}
+        </label>
+      )}
 
       <div className="relative">
+
+        {startAdornment && (
+          <div className="ui-input-start-adornment">
+            {startAdornment}
+          </div>
+        )}
 
         <input
           {...rest}
           id={inputId}
           className={`ui-input ${
+            startAdornment ? 'ui-input--with-start-adornment' : ''
+          } ${
             endAdornment ? 'ui-input--with-adornment' : ''
           } ${className}`}
         />
